@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- ch= 47-48 EVENTS -->
+    <!-- 5 -->
+    <button onclick="decreaseCounter()">Decrease</button>
+    <span id="counterValue">0</span>
+    <button onclick="increaseCounter()">Increase</button>
+
+    <!-- ch = 49-52 EVENTS-->
+    <!-- 1 -->
+    <h2>Sign Up</h2>
+
+    <form id="signupForm">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+        <button type="button" onclick="displayData()">Sign Up</button>
+    </form>
+    <div id="displayDiv"></div>
+
+<!-- 2 -->
+<div id="itemDetails">
+  <span id="shortDetails">This is a short description of the item... </span>
+  <span id="fullDetails" style="display: none;">This is the full, detailed description of the item, revealing all information.</span>
+  <button id="readMoreBtn" onclick="toggleDetails()">Read more</button>
+</div>
+
+<!-- 3 -->
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
